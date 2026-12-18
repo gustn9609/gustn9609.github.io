@@ -2,9 +2,9 @@
 # Fields: title, authors, venue, badge, image, arxiv, pdf, code, page, bibtex, note, selected
 main:
   - title: "Custom Forcing: Training-Free Subject Customization for Autoregressive Video Generation"
-    authors: "Yunseung Ok*, <span class='me'>Hyunsoo Kim</span>*, Minseo Kim, Suhyun Kim&#8224;"
+    authors: "Yunseung Ok*, <span class='me'>Hyunsoo Kim</span>*, Minseo Kim, Suhyun Kim"
     venue: "International Conference on Learning Representations <strong>(ICLR)</strong>, 2027."
-    note: "*: equal contribution, &#8224;: corresponding author"
+    note: "*: equal contribution"
     badge: "ICLR 2027"
     image: /assets/img/CustomForcing_teaser.png?v=2
     arxiv: https://arxiv.org/abs/2610.02914
