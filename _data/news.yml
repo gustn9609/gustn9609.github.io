@@ -1,4 +1,7 @@
 # Newest first. `content` accepts inline HTML.
+- date: "Dec 2026"
+  content: "Our paper on subject customization for autoregressive video generation (<a href='/custom-forcing/'>Custom Forcing</a>) is accepted to <strong>ICLR 2027</strong>! See you in San Francisco! &#x1F1FA;&#x1F1F8;"
+
 - date: "Sep 2026"
   content: "Our paper on concept erasure (<a href='https://arxiv.org/abs/2602.05339'>PAIR</a>) is accepted to <strong>NeurIPS 2026</strong>!"
 
